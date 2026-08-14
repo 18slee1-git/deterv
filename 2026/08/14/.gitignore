@@ -1,0 +1,5 @@
+# github에 올리면 안되는 폴더/파일 이름 쓰기
+
+__pycache__
+Thumbs.db
+.env
